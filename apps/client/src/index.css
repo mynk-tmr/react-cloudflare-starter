@@ -1,0 +1,8 @@
+@import "tailwindcss";
+
+/* Custom variant for dark theme */
+@custom-variant dark (&:where([data-scheme="dark"] *));
+
+* {
+  box-sizing: border-box;
+}

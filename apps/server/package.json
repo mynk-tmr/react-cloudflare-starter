@@ -1,0 +1,23 @@
+{
+  "name": "@repo/server",
+  "private": "true",
+  "scripts": {
+    "typegen": "wrangler types",
+    "dev": "wrangler dev --test-scheduled",
+    "typecheck": "tsc --noEmit",
+    "db:generate": "drizzle-kit generate",
+    "db:migrate": "wrangler d1 migrations apply notification-service-db --local"
+  },
+  "dependencies": {
+    "@hono/standard-validator": "^0.2.3",
+    "arktype": "^2.2.3",
+    "drizzle-orm": "1.0.0-rc.4",
+    "uuidv7": "^1.2.1"
+  },
+  "devDependencies": {
+    "@types/node": "latest",
+    "drizzle-kit": "1.0.0-rc.4",
+    "hono": "latest",
+    "wrangler": "latest"
+  }
+}

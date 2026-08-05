@@ -1,0 +1,18 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash",
+      "Edit",
+      "Write",
+      "Read",
+      "Glob",
+      "Grep",
+      "WebFetch",
+      "WebSearch",
+      "NotebookEdit",
+      "Task",
+      "Skill"
+    ],
+    "deny": ["Bash(npx *)", "Bash(bunx *)", "Bash(yarn *)", "Bash(grep *)"]
+  }
+}
